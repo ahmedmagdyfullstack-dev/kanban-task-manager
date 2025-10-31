@@ -1,0 +1,64 @@
+{
+  "tasks": [
+    {
+      "id": "9",
+      "title": "Optimize image loading",
+      "description": "Implement lazy loading and compression for large images",
+      "column": "backlog"
+    },
+    {
+      "id": "10",
+      "title": "Deploy production build",
+      "description": "Deploy latest stable version to production environment",
+      "column": "done"
+    },
+    {
+      "id": "11",
+      "title": "Create landing page animations",
+      "description": "Use Framer Motion for smooth transitions and fade effects",
+      "column": "backlog"
+    },
+    {
+      "id": "13",
+      "title": "Setup Docker environment",
+      "description": "Containerize backend and frontend services using Docker Compose",
+      "column": "in-progress"
+    },
+    {
+      "title": "Integrate payment gateway",
+      "description": "Add Stripe API integration for subscription payments",
+      "column": "review",
+      "id": "14"
+    },
+    {
+      "id": "15",
+      "title": "Add notifications system",
+      "description": "Implement push notifications for task updates and deadlines",
+      "column": "done"
+    },
+    {
+      "id": "16",
+      "title": "Design task detail modal",
+      "description": "Include task comments, attachments, and activity log",
+      "column": "done"
+    },
+    {
+      "id": "17",
+      "title": "Improve form validation",
+      "description": "Add schema-based validation with Yup and React Hook Form",
+      "column": "review"
+    },
+    {
+      "id": "18",
+      "title": "Set up GraphQL endpoint",
+      "description": "Expose data via Apollo Server for flexible client queries",
+      "column": "in-progress"
+    },
+    {
+      "id": "19",
+      "title": "Implement forgot password",
+      "description": "Add email-based password reset flow",
+      "column": "review"
+    }
+  ]
+}
